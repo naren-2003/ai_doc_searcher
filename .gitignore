@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.pyc
+
+# Environment
+.env
+
+# Database
+db/
+
+# Credentials
+credentials.json
+credentials/
+
+# Streamlit
+.streamlit/
+
+# OS
+.DS_Store
+Thumbs.db
